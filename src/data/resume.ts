@@ -12,7 +12,7 @@ export const resumeData = {
         github: "https://github.com/prince63aj",
         about: "Passionate Software Engineer with a strong foundation in Web Development and problem-solving. Dedicated to writing clean, maintainable code and building user-centric applications.",
         avatar: "/images/profile.jpeg",
-        resumeLink: "/Rohit_Yadav_Resume.pdf"
+        resumeLink: "/prince resume.pdf"
     },
     education: [
         {
